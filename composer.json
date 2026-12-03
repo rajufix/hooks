@@ -1,0 +1,27 @@
+{
+    "name": "rajufix/hooks",
+    "description": "hooks Library",
+    "type": "library",
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "autoload": {
+        "psr-4": {
+            "Rajufix\\": "src/"
+        },
+        "files": [
+            "src/functions.php"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "authors": [
+        {
+            "name": "rajufixit",
+            "email": "aliaamir72703@gmail.com"
+        }
+    ],
+    "require": {}
+}
